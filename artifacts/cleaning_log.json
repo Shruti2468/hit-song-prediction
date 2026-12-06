@@ -1,0 +1,31 @@
+{
+  "steps": [
+    {
+      "step": "Raw rows in CSV",
+      "rows": 114000
+    },
+    {
+      "step": "Drop rows with missing artist or title",
+      "rows": 113999
+    },
+    {
+      "step": "Drop broken audio analysis (tempo 0, time signature 0, shorter than 30 s)",
+      "rows": 113822
+    },
+    {
+      "step": "Drop mood, occasion, kids and country-label genres (22 of 114)",
+      "rows": 91834
+    },
+    {
+      "step": "Unique songs (artist + title), most popular version kept",
+      "rows": 65643
+    }
+  ],
+  "raw_genres": 114,
+  "n_tracks": 65643,
+  "n_artists": 14302,
+  "n_train": 59068,
+  "n_test": 6575,
+  "popularity_zero_share": 0.05804122297884009,
+  "ambiguous_share": 0.0644699358652103
+}
